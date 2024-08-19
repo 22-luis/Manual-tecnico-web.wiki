@@ -20,3 +20,14 @@ Antes de poder instalar las dependencias se debe verificar que la versión de no
 ```
  npm run dev o pnpm dev
 ```
+
+# Actualización de Dependencias
+
+Para mantener el proyecto actualizado, revisa regularmente las dependencias y actualizarlas.
+
+```
+npm outdated
+```
+```
+npm update
+```
