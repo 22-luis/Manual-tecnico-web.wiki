@@ -1,0 +1,1 @@
+El siguiente documento busca explicar lo más detallado posible los aspectos técnicos relacionados con el desarrollo y mantenimiento del sistema. La aplicación está construida utilizando React y Tailwind CSS, con Vite como el bundler.
