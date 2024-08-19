@@ -1,0 +1,13 @@
+# Dashboard
+# Curriculum
+# Faculty
+# ForgotPassword
+# Login
+# NotFound
+# Pensum
+# Subject
+# User
+# Settings
+### account
+### security
+# Redirect
