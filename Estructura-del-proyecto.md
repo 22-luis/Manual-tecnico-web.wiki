@@ -1,101 +1,25 @@
 ```
 └── 📁pensum-front
-    └── 📁.git
-        └── 📁hooks
-            └── applypatch-msg.sample
-            └── commit-msg.sample
-            └── fsmonitor-watchman.sample
-            └── post-update.sample
-            └── pre-applypatch.sample
-            └── pre-commit.sample
-            └── pre-merge-commit.sample
-            └── pre-push.sample
-            └── pre-rebase.sample
-            └── pre-receive.sample
-            └── prepare-commit-msg.sample
-            └── push-to-checkout.sample
-            └── update.sample
-        └── 📁info
-            └── exclude
-        └── 📁logs
-            └── 📁refs
-                └── 📁heads
-                    └── main
-                └── 📁remotes
-                    └── 📁origin
-                        └── 📁feature
-                            └── edit-index-modal
-                            └── zod-schemas
-                        └── 📁release
-                            └── 2.0.0
-                        └── develop
-                        └── HEAD
-                        └── main
-            └── HEAD
-        └── 📁objects/
-        └── 📁refs
-            └── 📁heads
-                └── main
-            └── 📁remotes
-                └── 📁origin
-                    └── 📁feature
-                        └── edit-index-modal
-                        └── zod-schemas
-                    └── 📁release
-                        └── 2.0.0
-                    └── develop
-                    └── HEAD
-                    └── main
-            └── 📁tags
-                └── v2.0.0
-        └── config
-        └── description
-        └── FETCH_HEAD
-        └── HEAD
-        └── index
-        └── ORIG_HEAD
-        └── packed-refs
-    └── 📁.github
-        └── 📁workflows
-            └── docker-image.yml
-    └── 📁.husky
-        └── 📁_
-            └── .gitignore
-            └── husky.sh
-        └── commit-msg
-        └── pre-commit
-        └── pre-rebase
-    └── 📁.vscode
-        └── settings.json
-    └── 📁public
-        └── favicon.png
-        └── manifest.json
+    └── 📁.git/
+    └── 📁.github/
+    └── 📁.husky/
+    └── 📁.vscode/
+    └── 📁public/
     └── 📁src
         └── 📁assets
-            └── 📁img
-                └── background.jpg
-                └── logo.png
+            └── 📁img/
         └── 📁common
-            └── 📁constants
-                └── Colors.ts
-                └── index.ts
-                └── Regex.ts
-                └── RomanNumbers.ts
-            └── 📁enums
-                └── Role.enum.ts
-            └── 📁helpers
-                └── CapitalizeFirstChar.helper.ts
+            └── 📁constants/
+            └── 📁enums/
+            └── 📁helpers/
             └── 📁interfaces
                 └── PensumResponse.interface.ts
                 └── Subject.interface.ts
                 └── SubjectStore.interface.ts
-            └── 📁types
-                └── ApiResponse.type.ts
+            └── 📁types/
         └── 📁components
-            └── 📁cards
-                └── DashboardItemCard.tsx
-            └── 📁header
-                └── TopBar.tsx
+            └── 📁cards/
+            └── 📁header/
             └── 📁inputs
                 └── PasswordInput.tsx
                 └── PictureUpload.tsx
@@ -106,8 +30,7 @@
             └── 📁modals
                 └── ConfirmationModal.tsx
                 └── EditModal.tsx
-            └── 📁notifications
-                └── CustomToast.tsx
+            └── 📁notifications/
             └── 📁pensum
                 └── PensumSubject.tsx
                 └── PensumSubjectInfo.tsx
@@ -145,24 +68,18 @@
             └── VerifyResetToken.dto.ts
         └── 📁pages
             └── 📁Curriculum
-                └── 📁[id]
-                    └── page.tsx
-                └── 📁new
-                    └── page.tsx
+                └── 📁[id]/
+                └── 📁new/
                 └── page.tsx
             └── 📁Dashboard
                 └── page.tsx
             └── 📁Faculty
-                └── 📁[id]
-                    └── page.tsx
-                └── 📁new
-                    └── page.tsx
+                └── 📁[id]/
+                └── 📁new/
                 └── page.tsx
             └── 📁ForgotPassword
-                └── 📁ResetPassword
-                    └── page.tsx
-                └── 📁VerifyToken
-                    └── page.tsx
+                └── 📁ResetPassword/
+                └── 📁VerifyToken/
                 └── page.tsx
             └── 📁Login
                 └── page.tsx
@@ -170,10 +87,8 @@
                 └── page.tsx
             └── 📁Pensum
                 └── 📁containers
-                    └── 📁ModalContainer
-                        └── ModalContainer.tsx
-                    └── 📁SubjectContainer
-                        └── SubjectContainer.tsx
+                    └── 📁ModalContainer/
+                    └── 📁SubjectContainer/
                 └── 📁stores
                     └── Subjects.store.ts
                 └── page.tsx
@@ -185,16 +100,12 @@
                 └── 📁security
                     └── page.tsx
             └── 📁Subject
-                └── 📁[id]
-                    └── page.tsx
-                └── 📁new
-                    └── page.tsx
+                └── 📁[id]/
+                └── 📁new/
                 └── page.tsx
             └── 📁User
-                └── 📁[id]
-                    └── page.tsx
-                └── 📁new
-                    └── page.tsx
+                └── 📁[id]/
+                └── 📁new/
                 └── page.tsx
         └── 📁schemas
             └── ChangePassword.schema.ts
