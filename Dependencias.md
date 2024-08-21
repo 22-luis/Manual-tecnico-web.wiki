@@ -46,9 +46,6 @@
     * **Descripción:** Biblioteca de gestión del estado para React.  
     * **Documentación:** [Zustand](https://github.com/pmndrs/zustand)
 
-16. **"@hookform/resolvers"**
-    * **Descripción:** Facilita la validación de formularios de una manera más declarativa y se integra bien con el enfoque de react-hook-form.  
-    * **Documentación:** [hookfrom](https://github.com/react-hook-form/resolvers)
 
 # **Dependencias de Desarrollo**
 
@@ -98,3 +95,7 @@
 15. **vite**  
     * **Descripción:** Herramienta de construcción rápida para aplicaciones modernas.  
     * **Documentación:** [Vite](https://vitejs.dev/)
+
+16. **"husky"**
+    * **Descripción:** Gestión de hooks para Git.   
+    * **Documentación:** [husky](https://github.com/typicode/husky)
