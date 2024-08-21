@@ -158,3 +158,6 @@
     └── tsconfig.node.json
     └── vite.config.ts
 ```
+# Estructura del código
+
+![image](https://github.com/user-attachments/assets/e1d43be3-4cd7-47e9-8fd4-be998cdf555d)
