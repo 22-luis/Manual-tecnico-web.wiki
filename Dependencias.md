@@ -1,3 +1,5 @@
+# Dependencias
+
 1. **@fortawesome/fontawesome-svg-core**  
    * **Descripción:** Núcleo de FontAwesome para manejar iconos SVG.  
 2. **@nextui-org/react**  
@@ -43,6 +45,10 @@
 15. **zustand**  
     * **Descripción:** Biblioteca de gestión del estado para React.  
     * **Documentación:** [Zustand](https://github.com/pmndrs/zustand)
+
+16. **"@hookform/resolvers"**
+    * **Descripción:** Facilita la validación de formularios de una manera más declarativa y se integra bien con el enfoque de react-hook-form.  
+    * **Documentación:** [hookfrom](https://github.com/react-hook-form/resolvers)
 
 # **Dependencias de Desarrollo**
 
