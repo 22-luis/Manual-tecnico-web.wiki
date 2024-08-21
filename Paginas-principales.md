@@ -1,6 +1,3 @@
-# Estructura del código
-
-![image](https://github.com/user-attachments/assets/09ae242c-b255-4ebf-8db4-b07677d082c5)
 # Dependencias generales
 * React
 * Helmet
