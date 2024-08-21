@@ -167,6 +167,7 @@
 * .env.example : Archivo de ejemplo de variables de entorno para configuración local.   
 * .eslintrc.cjs : Configuración de ESLint para el análisis estático del código.  
 * 📁.github/📁workflows/docker-image.yml : Define el flujo de trabajo para construir, probar y publicar una imagen Docker automáticamente.  
+* 📁.husky : Gestionar y configurar hooks de Git. 
 * .gitignore : Lista de archivos y directorios que Git debe ignorar.   
 * docker-compose.yml : Definición de servicios, redes y volúmenes para Docker Compose.   
 * Dockerfile : Instrucciones para construir la imagen Docker de la aplicación.   
