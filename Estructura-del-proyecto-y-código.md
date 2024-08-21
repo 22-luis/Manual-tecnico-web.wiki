@@ -233,21 +233,21 @@
 * 📁notifications : Contiene componentes para mostrar notificaciones.  
   * CustomToast.tsx : Componente para mostrar mensajes de notificación tipo "toast".  
 * 📁pensum : Contiene componentes específicos para la funcionalidad de pensum.  
-       *PensumSubject.tsx : Componente para mostrar la información de un sujeto del pensum.  
-       *PensumSubjectInfo.tsx : Componente para mostrar detalles adicionales de un sujeto del pensum.  
-       *PensumSubjectModal.tsx : Componente para mostrar un modal con información de un sujeto del pensum.  
-       *SearchSubject.tsx : Componente para buscar sujetos en el pensum.  
-       *SubjectItem.tsx : Componente para mostrar un ítem de sujeto en una lista.  
+       * PensumSubject.tsx : Componente para mostrar la información de un sujeto del pensum.  
+       * PensumSubjectInfo.tsx : Componente para mostrar detalles adicionales de un sujeto del pensum.  
+       * PensumSubjectModal.tsx : Componente para mostrar un modal con información de un sujeto del pensum.  
+       * SearchSubject.tsx : Componente para buscar sujetos en el pensum.  
+       * SubjectItem.tsx : Componente para mostrar un ítem de sujeto en una lista.  
 * 📁sidebar : Contiene componentes relacionados con la barra lateral.  
-       *SideBar.tsx : Componente para la barra lateral principal de navegación.  
-       *SideBar\_Divider.tsx : Componente para dividir secciones en la barra lateral.  
-       *SideBar\_InfoExit.tsx : Componente para mostrar información y opciones de salida en la barra lateral.  
-       *SideBar\_Section.tsx : Componente para agrupar elementos en secciones dentro de la barra lateral.  
+       * SideBar.tsx : Componente para la barra lateral principal de navegación.  
+       * SideBar\_Divider.tsx : Componente para dividir secciones en la barra lateral.  
+       * SideBar\_InfoExit.tsx : Componente para mostrar información y opciones de salida en la barra lateral.  
+       * SideBar\_Section.tsx : Componente para agrupar elementos en secciones dentro de la barra lateral.  
 * 📁table : Contiene componentes para mostrar tablas de datos.  
-       *PaginatedTable.tsx : Componente para mostrar una tabla con paginación.  
-       *PreviewFormTable.tsx : Componente para mostrar una tabla con vista previa de formularios.  
-       *TableHeader.tsx : Componente para la cabecera de una tabla.  
-       *utils.ts : Contiene utilidades y funciones auxiliares para el manejo de tablas.  
+       * PaginatedTable.tsx : Componente para mostrar una tabla con paginación.  
+       * PreviewFormTable.tsx : Componente para mostrar una tabla con vista previa de formularios.  
+       * TableHeader.tsx : Componente para la cabecera de una tabla.  
+       * utils.ts : Contiene utilidades y funciones auxiliares para el manejo de tablas.  
     
 
 ## Descripción de carpetas y archivos en src/pages
